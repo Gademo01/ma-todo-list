@@ -2,3 +2,5 @@
 [ ] Faire du sport 
 [ ] Lire un livre
 [ ] Appeler maman
+[ ] Apprendre GitHub
+[ ] Connaissance certaine
