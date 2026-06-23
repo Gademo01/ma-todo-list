@@ -4,3 +4,4 @@
 [ ] Appeler maman
 [ ] Apprendre GitHub
 [ ] Connaissance certaine
+[ ] Tester les branches Git
